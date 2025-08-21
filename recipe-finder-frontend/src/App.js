@@ -1,0 +1,9 @@
+import logo from './logo.svg';
+import './App.css';
+import RecipePage from './pages/RecipePage';
+
+function App() {
+  return <RecipePage />
+}
+
+export default App;
